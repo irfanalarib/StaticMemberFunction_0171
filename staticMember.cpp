@@ -27,4 +27,11 @@ void Mahasiswa::setID()
 {
     id = nim;
     nim++; 
+};
+
+void Mahasiswa::printAll()
+{
+    cout << "ID : " << id << endl;
+    cout << "Nama : " << nama << endl;
+    cout << endl;
 }
