@@ -14,4 +14,10 @@ public:
         nama = "Belum terdaftar";
         cout << "Default Constructor dipanggil." << endl;
     }
+
+    Kendaraan(int pId) {
+        id = pId;
+        nama = "Nama belum diisi";
+        cout << "Constructor (ID) dipanggil." << endl;
+    }
 }
