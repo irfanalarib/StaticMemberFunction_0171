@@ -20,4 +20,10 @@ public:
         nama = "Nama belum diisi";
         cout << "Constructor (ID) dipanggil." << endl;
     }
+
+    Kendaraan(string pNama) {
+        id = 0; // Default ID
+        nama = pNama;
+        cout << "Constructor (Nama) dipanggil." << endl;
+    }
 }
