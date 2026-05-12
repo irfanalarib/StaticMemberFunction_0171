@@ -18,3 +18,6 @@ public:
         setID(); // memanggil fungsi setID() untuk mengisi nilai id
     }
 }
+
+//memberi values ke variable nim dari class mahasiswa
+int Mahasiswa::nim = 10;
