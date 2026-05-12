@@ -26,4 +26,10 @@ public:
         nama = pNama;
         cout << "Constructor (Nama) dipanggil." << endl;
     }
+
+    Kendaraan(int pId, string pNama) {
+        id = pId;
+        nama = pNama;
+        cout << "Constructor Lengkap dipanggil." << endl;
+    }
 }
