@@ -6,4 +6,5 @@ class buku {
     string judul;
 
 public:
+    string setget(string judul)
 }
