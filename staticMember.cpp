@@ -5,4 +5,5 @@ class Mahasiswa { // membuat class Mahasiswa
 
 public:
     static int nim; // membuat static member variabel nim
+    int id; // membuat member variabel id
 }
