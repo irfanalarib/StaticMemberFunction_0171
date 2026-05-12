@@ -52,4 +52,10 @@ int main(){
     Mahasiswa::setNim(100);
     Mahasiswa mhs3("Andi Kurnia");
     Mahasiswa mhs4("Joko Purbo");
+
+    //memanggil fungsi printAll() untuk menampilkan data mahasiswa
+    mhs1.printAll();
+    mhs2.printAll();
+    mhs3.printAll();
+    mhs4.printAll();
 }
