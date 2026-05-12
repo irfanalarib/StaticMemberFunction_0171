@@ -32,4 +32,9 @@ public:
         nama = pNama;
         cout << "Constructor Lengkap dipanggil." << endl;
     }
+
+    void tampilkanInfo() {
+        cout << "ID Kendaraan: " << id << " | Nama Kendaraan: " << nama << endl;
+        cout << "----------------------------------------------------" << endl;
+    }
 }
