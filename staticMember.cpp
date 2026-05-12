@@ -11,4 +11,10 @@ public:
     //deklarasi fungsi setID() dan printAll()
     void setID();
     void printAll();
+
+    //pembuatan constructor mahasiswa dengan parameter pnama
+    Mahasiswa(string pnama) :nama(pnama)
+    {
+        setID(); // memanggil fungsi setID() untuk mengisi nilai id
+    }
 }
