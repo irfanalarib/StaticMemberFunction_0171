@@ -37,5 +37,9 @@ void Mahasiswa::printAll()
 };
 
 int main(){
-    
+    //membuat objek dan memberi nilai
+    Mahasiswa mhs1("Lia kurnia");
+    Mahasiswa mhs2("Asroni");
+    Mahasiswa mhs3("Andi Kurnia");
+    Mahasiswa mhs4("Joko Purbo");
 }
