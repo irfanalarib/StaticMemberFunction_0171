@@ -4,4 +4,5 @@ using namespace std;
 class Mahasiswa { // membuat class Mahasiswa
 
 public:
+    static int nim; // membuat static member variabel nim
 }
