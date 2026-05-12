@@ -58,4 +58,10 @@ int main(){
     mhs2.printAll();
     mhs3.printAll();
     mhs4.printAll();
+
+    //menampilkan nim terakhir yang diproses
+    cout << "Akses diluar objek : " << Mahasiswa::getNim() << endl;
+    system("pause");
+
+    return 0;
 }
