@@ -21,3 +21,10 @@ public:
 
 //memberi values ke variable nim dari class mahasiswa
 int Mahasiswa::nim = 10;
+
+//mengimplementasikan prosedure - prosedure diluar kelas
+void Mahasiswa::setID()
+{
+    id = nim;
+    nim++; 
+}
