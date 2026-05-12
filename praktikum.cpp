@@ -38,3 +38,20 @@ public:
         cout << "----------------------------------------------------" << endl;
     }
 }
+
+int main() {
+    cout << "--- Program Pengelolaan Data Kendaraan ---" << endl << endl;
+
+    Kendaraan mobil1;                             
+    Kendaraan mobil2(101);                        
+    Kendaraan mobil3("Motor Honda");              
+    Kendaraan mobil4(202, "Mobil Toyota");        
+
+    cout << endl << "--- Hasil Informasi Kendaraan ---" << endl;
+    mobil1.tampilkanInfo();
+    mobil2.tampilkanInfo();
+    mobil3.tampilkanInfo();
+    mobil4.tampilkanInfo();
+
+    return 0;
+}
