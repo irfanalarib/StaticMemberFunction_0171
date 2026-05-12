@@ -30,3 +30,9 @@ public:
 }
 
 int Mahasiswa::nim = 0;
+
+//pendefinisian prosedure - prosedure diluar kelas
+void Mahasiswa::setID()
+{
+    id = ++nim;
+}
