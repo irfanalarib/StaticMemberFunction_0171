@@ -43,3 +43,13 @@ void Mahasiswa::printAll()
     cout << "Nama : " << nama << endl;
     cout << endl;
 }
+
+int main(){
+    //pembuatan objek dan memberi nilai
+    Mahasiswa mhs1("Lia kurnia");
+    Mahasiswa mhs2("Asroni");
+    //memberi nilai pada setiap setNim() untuk mengubah nilai nim
+    Mahasiswa::setNim(100);
+    Mahasiswa mhs3("Andi Kurnia");
+    Mahasiswa mhs4("Joko Purbo");
+}
