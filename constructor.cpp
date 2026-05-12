@@ -1,18 +1,18 @@
 #include <iostream>
 using namespace std;
 
-class Mahasiswa { // membuat class Mahasiswa
+class mahasiswa { // membuat class Mahasiswa
 public:
-    Mahasiswa();// constructor
+    mahasiswa();// constructor
 };
 
-Mahasiswa::Mahasiswa() // implementasi constructor
+mahasiswa::mahasiswa() // implementasi constructor
 {
     cout << "Constructor Mahasiswa dipanggil" << endl;
 }
 
 int main()
 {
-    Mahasiswa mhs; // membuat objek 
+    mahasiswa mhs; // membuat objek 
     return 0;
 }
