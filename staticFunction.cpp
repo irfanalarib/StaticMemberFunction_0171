@@ -18,4 +18,8 @@ public:
     static void setNim(int pnim) {
         nim = pnim;
     };
+
+    static int getNim() {
+        return nim;
+    }
 }
