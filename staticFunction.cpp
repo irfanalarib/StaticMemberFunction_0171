@@ -10,4 +10,7 @@ privaate:
 public:
     int id;
     string nama;
+
+    void setID();
+    void printAll();
 }
